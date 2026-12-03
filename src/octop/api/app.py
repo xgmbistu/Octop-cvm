@@ -132,6 +132,10 @@ def build_app(server: OctopServer) -> FastAPI:
     install_jwt_auth(app, server)
     install_setup_lockdown(app, server)
 
+    from octop.welcome import router as welcome_router
+
+    app.include_router(welcome_router)
+
     from octop.infra.setup.tls.challenge import challenge_store
 
     @app.get("/.well-known/acme-challenge/{token}", include_in_schema=False)
