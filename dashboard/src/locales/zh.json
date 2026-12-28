@@ -162,7 +162,8 @@
     "INVITE_USED": "该邀请码已被使用。",
     "INVITE_EXPIRED": "该邀请码已过期。",
     "INVITE_REVOKED": "该邀请码已被撤销。",
-    "INVITE_RATE_LIMITED": "邀请尝试次数过多，请稍后再试。"
+    "INVITE_RATE_LIMITED": "邀请尝试次数过多，请稍后再试。",
+    "INVALID_PARAMETER": "参数无效。"
   },
   "nav": {
     "chat": "对话",

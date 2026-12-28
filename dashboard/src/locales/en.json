@@ -162,7 +162,8 @@
     "INVITE_USED": "This invite code has already been used.",
     "INVITE_EXPIRED": "This invite code has expired.",
     "INVITE_REVOKED": "This invite code has been revoked.",
-    "INVITE_RATE_LIMITED": "Too many invite attempts. Try again later."
+    "INVITE_RATE_LIMITED": "Too many invite attempts. Try again later.",
+    "INVALID_PARAMETER": "Invalid parameter."
   },
   "nav": {
     "chat": "Conversation",
