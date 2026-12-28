@@ -29,7 +29,7 @@ admin can clear the lockout with `POST /api/users/{id}/unlock-login`.
 
 ### Public endpoints (no token)
 
-`/api/docs`, `/api/openapi.json`, `/api/health`, `/api/setup/*`,
+`/api/docs`, `/api/openapi.json`, `/api/health`, `/api/wally-test`, `/api/setup/*`,
 `/api/auth/login`, `/api/auth/oidc/status`, `/api/auth/oidc/start`,
 `/api/auth/oidc/callback`, `/api/auth/oidc/exchange`,
 `/api/connectors/oauth/callback`, and `/api/internal/mcp/*`. All other routes are JWT-gated by
@@ -63,6 +63,7 @@ routes until the wizard finishes.
 | `PATCH`  | `/auth/me` | user | body `{display_name?, locale?, ...}` |
 | `POST`   | `/auth/change-password` | user | body `{old_password, new_password}` → `204` |
 | `GET`    | `/health` | public | `{status: "ok", version}` |
+| `GET`    | `/wally-test` | public | Query `name` (1-64 chars of `[A-Za-z0-9_-]`); returns `{echo, timestamp}` (RFC 3339 UTC). Invalid `name` returns `400` with `INVALID_PARAMETER`. |
 
 ## Users (admin)
 
