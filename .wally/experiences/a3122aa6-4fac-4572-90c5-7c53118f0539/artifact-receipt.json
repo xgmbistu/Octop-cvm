@@ -1,0 +1,25 @@
+{
+  "task_id": "a3122aa6-4fac-4572-90c5-7c53118f0539",
+  "documents": {
+    "01-clarify.md": {
+      "sha256": "e8b76b1470a1042b63ed750a66e8af1adc7776f113a6389a0a2091ad48d40bff",
+      "path": ".wally/experiences/a3122aa6-4fac-4572-90c5-7c53118f0539/01-clarify.md",
+      "recovered": false
+    },
+    "02-plan.md": {
+      "sha256": "6863926c2facc5542ff3651a9ac936d5e8bc5d1aa06f0695fa7362306c2c59d1",
+      "path": ".wally/experiences/a3122aa6-4fac-4572-90c5-7c53118f0539/02-plan.md",
+      "recovered": false
+    },
+    "03-implement.md": {
+      "sha256": "de7a9702e3037717bbf82e23368e71edb0e422d78e01b7e6247ebeb1bdf5ec8d",
+      "path": ".wally/experiences/a3122aa6-4fac-4572-90c5-7c53118f0539/03-implement.md",
+      "recovered": false
+    },
+    "06-review-commit.md": {
+      "sha256": "81e9bac20682a4ab8a729c75e6268dd38f69462149509f0eba1efa7dadda5119",
+      "path": ".wally/experiences/a3122aa6-4fac-4572-90c5-7c53118f0539/06-review-commit.md",
+      "recovered": false
+    }
+  }
+}
