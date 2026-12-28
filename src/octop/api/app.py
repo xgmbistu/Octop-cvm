@@ -141,6 +141,10 @@ def build_app(server: OctopServer) -> FastAPI:
             raise HTTPException(status_code=404, detail="challenge not found")
         return PlainTextResponse(body)
 
+    @app.get("/welcome", summary="Return a welcome message")
+    async def welcome() -> JSONResponse:
+        return JSONResponse(content={"message": "welcome"})
+
     from octop.api.routers import (
         acp,
         admin,

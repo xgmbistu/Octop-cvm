@@ -232,6 +232,17 @@ octop service start
 
 Open **http://127.0.0.1:8088**. With Docker first-run defaults, sign in as `admin` / `Octop123` and change the password immediately. Interactive `octop init` / the setup wizard asks you to choose a password (≥8 characters, letters and digits).
 
+### Public endpoints
+
+| Method | Path | Auth | Response |
+|--------|------|------|----------|
+| `GET` | `/welcome` | none | `200` `application/json` — `{"message":"welcome"}` |
+
+```bash
+curl http://127.0.0.1:8088/welcome
+# {"message":"welcome"}
+```
+
 ### Docker (recommended for production)
 
 ```bash
