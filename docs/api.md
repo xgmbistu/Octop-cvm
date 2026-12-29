@@ -63,6 +63,7 @@ routes until the wizard finishes.
 | `PATCH`  | `/auth/me` | user | body `{display_name?, locale?, ...}` |
 | `POST`   | `/auth/change-password` | user | body `{old_password, new_password}` → `204` |
 | `GET`    | `/health` | public | `{status: "ok", version}` |
+| `POST`   | `/wally-test` | user | body `{message}` (non-blank, <=128 chars) → `{echo, timestamp}`; invalid input → `400 WALLY_TEST_INVALID` |
 
 ## Users (admin)
 
