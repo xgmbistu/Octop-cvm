@@ -187,6 +187,7 @@ def build_app(server: OctopServer) -> FastAPI:
         usage,
         users,
         voice,
+        wally_test,
         workspace,
     )
     from octop.api.routers.filesystem import router as filesystem_router
@@ -262,6 +263,7 @@ def build_app(server: OctopServer) -> FastAPI:
             _RouterMount(ollama_models.router, "/api", ["ollama"]),
             _RouterMount(onnx_models.router, "/api", ["onnx"]),
             _RouterMount(plugins.router, "/api", ["plugins"]),
+            _RouterMount(wally_test.router, "/api", ["wally-test"]),
         ],
     )
 
